@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mahmoud Elsanoor | Digital Marketing Portfolio</title>
+  <meta name="description" content="Digital marketing portfolio: strategy, performance, SEO, social media, analytics, and leadership."/>
+  <style>
+    :root{--bg:#0b1020;--card:#111a33;--text:#eef2ff;--muted:#b9c2ff;--line:#223060;--link:#9bb6ff;}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,var(--bg),#070a14);color:var(--text);}
+    .wrap{max-width:980px;margin:0 auto;padding:42px 18px;}
+    .top{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+    .hero{flex:1;min-width:280px}
+    h1{font-size:36px;margin:0 0 8px}
+    .muted{color:var(--muted);margin:0 0 16px;line-height:1.6}
+    .tags{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 28px}
+    .tag{border:1px solid var(--line);padding:8px 12px;border-radius:999px;font-size:13px}
+    a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+    .card{background:rgba(17,26,51,.92);border:1px solid var(--line);border-radius:16px;padding:16px}
+    .card h3{margin:0 0 10px;font-size:18px}
+    .k{color:var(--muted);font-size:13px;margin:10px 0 6px}
+    .footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .btn{display:inline-block;border:1px solid var(--line);padding:10px 12px;border-radius:12px;background:transparent}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="hero">
+        <h1>Mahmoud Elsanoor</h1>
+        <p class="muted">
+          Digital Marketing Leader focused on ROI-driven growth across paid media, SEO, content, social, and analytics.
+          I build strategies, lead teams, manage budgets, and optimize conversion with clear KPI reporting.
+        </p>
+
+        <div class="tags">
+          <span class="tag">Digital Strategy</span>
+          <span class="tag">Performance Marketing</span>
+          <span class="tag">SEO & Content</span>
+          <span class="tag">Social Media</span>
+          <span class="tag">Analytics & Reporting</span>
+          <span class="tag">Team & Vendor Management</span>
+        </div>
+
+        <div class="btns">
+          <a class="btn" href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a class="btn" href="mailto:youremail@example.com">Email</a>
+          <a class="btn" href="#case-studies">Case Studies</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="case-studies" style="margin:34px 0 12px;">Selected Case Studies</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Campaign / Project Title</h3>
+        <div class="k">Goal</div>
+        <div>What was the business objective?</div>
+        <div class="k">Strategy</div>
+        <div>What channels and approach did you use?</div>
+        <div class="k">Outcome</div>
+        <div>Key results (KPIs, growth, conversions, cost efficiency).</div>
+      </div>
+
+      <div class="card">
+        <h3>Campaign / Project Title</h3>
+        <div class="k">Goal</div>
+        <div>…</div>
+        <div class="k">Strategy</div>
+        <div>…</div>
+        <div class="k">Outcome</div>
+        <div>…</div>
+      </div>
+
+      <div class="card">
+        <h3>Digital Optimization / Transformation</h3>
+        <div class="k">Focus</div>
+        <div>Website / landing page improvements, tracking, UX, conversion.</div>
+        <div class="k">What I did</div>
+        <div>Analytics setup, testing ideas, reporting cadence, optimization plan.</div>
+        <div class="k">Impact</div>
+        <div>Conversion lift / lead quality / traffic growth (add numbers if possible).</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div><b>Tools:</b> Meta Ads, Google Ads, GA4, Search Console, Looker Studio, CRM/Email tools, creative suites.</div>
+      <div style="margin-top:8px;">© <span id="y"></span> Mahmoud Elsanoor — Portfolio</div>
+    </div>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
